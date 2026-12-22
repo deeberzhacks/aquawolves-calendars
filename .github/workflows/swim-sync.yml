@@ -8,6 +8,13 @@ on:
     - cron: "0 15,20 * * *"     # every day ~8am and ~1pm Denver
     - cron: "0 1 * * 2-6"       # weeknights ~6pm Denver
   workflow_dispatch: {}         # the "Run workflow" button
+  push:                         # publish right away when the code changes
+    branches: [main]
+    paths:
+      - "swim_sync.py"
+      - "meet_lookup.py"
+      - "requirements.txt"
+      - ".github/workflows/swim-sync.yml"
 
 permissions:
   contents: write    # save the updated calendars back to the repo
