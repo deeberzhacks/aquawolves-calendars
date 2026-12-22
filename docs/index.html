@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aquawolves Practice Calendars</title>
+<style>
+  :root { --ink:#0B2545; --muted:#5B6B7F; --bg:#F4F7FA; --card:#fff; --line:#DDE4EC; --accent:#0E7C86; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         color:var(--ink); background:var(--bg); }
+  header { background:linear-gradient(160deg,#0B2545 0%,#13315C 55%,#0E7C86 100%); color:#fff; padding:40px 20px 56px; }
+  .wrap { max-width:880px; margin:0 auto; }
+  header h1 { margin:0 0 6px; font-size:30px; letter-spacing:-.3px; }
+  header p { margin:0; opacity:.85; max-width:560px; }
+  main { margin-top:-32px; padding:0 16px 40px; }
+  .how { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin-bottom:18px; font-size:15px; }
+  .how b { color:var(--accent); }
+  ul.grid { list-style:none; padding:0; margin:0; display:grid; gap:14px; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); }
+  .cal { background:var(--card); border:1px solid var(--line); border-top:4px solid var(--c); border-radius:14px; padding:16px; }
+  .cal-head { display:flex; align-items:center; gap:10px; }
+  .dot { width:14px; height:14px; border-radius:50%; background:var(--c); flex:none; }
+  .cal h2 { margin:0; font-size:19px; }
+  .next { margin:6px 0 14px; color:var(--muted); font-size:14px; min-height:42px; }
+  .btns { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+  .btn { font-family:inherit; font-size:14px; font-weight:600; line-height:1; padding:11px 8px; border-radius:9px;
+          border:1px solid var(--line); background:#fff; color:var(--ink); text-decoration:none; cursor:pointer;
+          text-align:center; white-space:nowrap; }
+  .btn.primary { grid-column:1 / -1; background:var(--ink); border-color:var(--ink); color:#fff; padding:13px 8px; }
+  .btn:hover { border-color:var(--ink); }
+  .note { color:var(--muted); font-size:14px; margin-top:22px; }
+  .draft { display:inline-block; font-weight:700; font-size:12px; letter-spacing:.4px; color:#8A5A00; background:#FFF3D6;
+            border:1px solid #F2D58C; border-radius:6px; padding:1px 6px; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Aquawolves Practice Calendars</h1>
+  <p>Subscribe to your swimmer's group and practices show up on your phone, and update when Coach posts changes.</p>
+</div></header>
+<main><div class="wrap">
+  <div class="how">
+    Tap <b>Subscribe on iPhone / Mac</b> on your phone to subscribe in Apple Calendar, or <b>Google</b> on a computer for Google Calendar.
+    Events marked <span class="draft">DRAFT</span> come from Coach's tentative schedule and switch to final automatically.
+  </div>
+  <ul class="grid">
+      <li class="cal" style="--c:#B3261E">
+        <div class="cal-head"><span class="dot"></span><h2>Nationals</h2></div>
+        <p class="next">Next: Tue 12/22, 2:00pm–3:30pm · Cherry Creek HS Pool</p>
+        <div class="btns">
+          <a class="btn primary" href="webcal://deeberzhacks.github.io/aquawolves-calendars/nationals.ics">Subscribe on iPhone / Mac</a>
+          <a class="btn" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fnationals.ics" target="_blank" rel="noopener">Google</a>
+          <a class="btn" href="https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fnationals.ics&name=Aquawolves%20%E2%80%93%20Nationals" target="_blank" rel="noopener">Outlook</a>
+          <button class="btn copy" data-url="https://deeberzhacks.github.io/aquawolves-calendars/nationals.ics">Copy link</button>
+        </div>
+      </li>
+      <li class="cal" style="--c:#6A1B9A">
+        <div class="cal-head"><span class="dot"></span><h2>National Prep</h2></div>
+        <p class="next">Next: Tue 12/22, 2:00pm–3:30pm · Cherry Creek HS Pool</p>
+        <div class="btns">
+          <a class="btn primary" href="webcal://deeberzhacks.github.io/aquawolves-calendars/national-prep.ics">Subscribe on iPhone / Mac</a>
+          <a class="btn" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fnational-prep.ics" target="_blank" rel="noopener">Google</a>
+          <a class="btn" href="https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fnational-prep.ics&name=Aquawolves%20%E2%80%93%20National%20Prep" target="_blank" rel="noopener">Outlook</a>
+          <button class="btn copy" data-url="https://deeberzhacks.github.io/aquawolves-calendars/national-prep.ics">Copy link</button>
+        </div>
+      </li>
+      <li class="cal" style="--c:#00695C">
+        <div class="cal-head"><span class="dot"></span><h2>Seniors</h2></div>
+        <p class="next">Next: Tue 12/22, 3:30pm–5:00pm · Cherry Creek HS Pool</p>
+        <div class="btns">
+          <a class="btn primary" href="webcal://deeberzhacks.github.io/aquawolves-calendars/seniors.ics">Subscribe on iPhone / Mac</a>
+          <a class="btn" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fseniors.ics" target="_blank" rel="noopener">Google</a>
+          <a class="btn" href="https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fseniors.ics&name=Aquawolves%20%E2%80%93%20Seniors" target="_blank" rel="noopener">Outlook</a>
+          <button class="btn copy" data-url="https://deeberzhacks.github.io/aquawolves-calendars/seniors.ics">Copy link</button>
+        </div>
+      </li>
+      <li class="cal" style="--c:#C89B0C">
+        <div class="cal-head"><span class="dot"></span><h2>Gold</h2></div>
+        <p class="next">Next: Tue 12/22, 3:30pm–5:00pm · Cherry Creek HS Pool</p>
+        <div class="btns">
+          <a class="btn primary" href="webcal://deeberzhacks.github.io/aquawolves-calendars/gold.ics">Subscribe on iPhone / Mac</a>
+          <a class="btn" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fgold.ics" target="_blank" rel="noopener">Google</a>
+          <a class="btn" href="https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fgold.ics&name=Aquawolves%20%E2%80%93%20Gold" target="_blank" rel="noopener">Outlook</a>
+          <button class="btn copy" data-url="https://deeberzhacks.github.io/aquawolves-calendars/gold.ics">Copy link</button>
+        </div>
+      </li>
+      <li class="cal" style="--c:#1446A0">
+        <div class="cal-head"><span class="dot"></span><h2>Cobalt</h2></div>
+        <p class="next">Next: Tue 12/22, 3:30pm–5:00pm · Cherry Creek HS Pool</p>
+        <div class="btns">
+          <a class="btn primary" href="webcal://deeberzhacks.github.io/aquawolves-calendars/cobalt.ics">Subscribe on iPhone / Mac</a>
+          <a class="btn" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fcobalt.ics" target="_blank" rel="noopener">Google</a>
+          <a class="btn" href="https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fcobalt.ics&name=Aquawolves%20%E2%80%93%20Cobalt" target="_blank" rel="noopener">Outlook</a>
+          <button class="btn copy" data-url="https://deeberzhacks.github.io/aquawolves-calendars/cobalt.ics">Copy link</button>
+        </div>
+      </li>
+      <li class="cal" style="--c:#8A939C">
+        <div class="cal-head"><span class="dot"></span><h2>Silver</h2></div>
+        <p class="next">Next: Tue 12/22, 5:00pm–6:00pm · Cherry Creek HS Pool</p>
+        <div class="btns">
+          <a class="btn primary" href="webcal://deeberzhacks.github.io/aquawolves-calendars/silver.ics">Subscribe on iPhone / Mac</a>
+          <a class="btn" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fsilver.ics" target="_blank" rel="noopener">Google</a>
+          <a class="btn" href="https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fsilver.ics&name=Aquawolves%20%E2%80%93%20Silver" target="_blank" rel="noopener">Outlook</a>
+          <button class="btn copy" data-url="https://deeberzhacks.github.io/aquawolves-calendars/silver.ics">Copy link</button>
+        </div>
+      </li>
+      <li class="cal" style="--c:#2F80ED">
+        <div class="cal-head"><span class="dot"></span><h2>Blue</h2></div>
+        <p class="next">Next: Tue 12/22, 5:00pm–6:00pm · Cherry Creek HS Pool</p>
+        <div class="btns">
+          <a class="btn primary" href="webcal://deeberzhacks.github.io/aquawolves-calendars/blue.ics">Subscribe on iPhone / Mac</a>
+          <a class="btn" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fblue.ics" target="_blank" rel="noopener">Google</a>
+          <a class="btn" href="https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fblue.ics&name=Aquawolves%20%E2%80%93%20Blue" target="_blank" rel="noopener">Outlook</a>
+          <button class="btn copy" data-url="https://deeberzhacks.github.io/aquawolves-calendars/blue.ics">Copy link</button>
+        </div>
+      </li>
+      <li class="cal" style="--c:#A0612B">
+        <div class="cal-head"><span class="dot"></span><h2>Bronze</h2></div>
+        <p class="next">Next: Tue 12/22, 5:00pm–6:00pm · Cherry Creek HS Pool</p>
+        <div class="btns">
+          <a class="btn primary" href="webcal://deeberzhacks.github.io/aquawolves-calendars/bronze.ics">Subscribe on iPhone / Mac</a>
+          <a class="btn" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fbronze.ics" target="_blank" rel="noopener">Google</a>
+          <a class="btn" href="https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fbronze.ics&name=Aquawolves%20%E2%80%93%20Bronze" target="_blank" rel="noopener">Outlook</a>
+          <button class="btn copy" data-url="https://deeberzhacks.github.io/aquawolves-calendars/bronze.ics">Copy link</button>
+        </div>
+      </li>
+      <li class="cal" style="--c:#0B2545">
+        <div class="cal-head"><span class="dot"></span><h2>All groups</h2></div>
+        <p class="next">Every group in one calendar (handy for coaches)</p>
+        <div class="btns">
+          <a class="btn primary" href="webcal://deeberzhacks.github.io/aquawolves-calendars/all-groups.ics">Subscribe on iPhone / Mac</a>
+          <a class="btn" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fall-groups.ics" target="_blank" rel="noopener">Google</a>
+          <a class="btn" href="https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fall-groups.ics&name=Aquawolves%20%E2%80%93%20All%20groups" target="_blank" rel="noopener">Outlook</a>
+          <button class="btn copy" data-url="https://deeberzhacks.github.io/aquawolves-calendars/all-groups.ics">Copy link</button>
+        </div>
+      </li>
+      <li class="cal" style="--c:#E4572E">
+        <div class="cal-head"><span class="dot"></span><h2>Meets</h2></div>
+        <p class="next">Meet days from the schedule</p>
+        <div class="btns">
+          <a class="btn primary" href="webcal://deeberzhacks.github.io/aquawolves-calendars/meets.ics">Subscribe on iPhone / Mac</a>
+          <a class="btn" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fmeets.ics" target="_blank" rel="noopener">Google</a>
+          <a class="btn" href="https://outlook.live.com/calendar/0/addfromweb?url=https%3A%2F%2Fdeeberzhacks.github.io%2Faquawolves-calendars%2Fmeets.ics&name=Aquawolves%20%E2%80%93%20Meets" target="_blank" rel="noopener">Outlook</a>
+          <button class="btn copy" data-url="https://deeberzhacks.github.io/aquawolves-calendars/meets.ics">Copy link</button>
+        </div>
+      </li>
+  </ul>
+  <p class="note">Calendars last changed Tue Dec 22, 3:14 PM. Schedules come from Coach's posts on the Aquawolves News page.
+  This is a volunteer-run convenience; if anything looks off, the team site is the source of truth.</p>
+</div></main>
+<script>
+  document.querySelectorAll('.copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var url = b.dataset.url, done = function () { b.textContent = 'Copied!'; setTimeout(function () { b.textContent = 'Copy link'; }, 1800); };
+      if (navigator.clipboard) { navigator.clipboard.writeText(url).then(done, function () { prompt('Copy this link:', url); }); }
+      else { prompt('Copy this link:', url); }
+    });
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aquawolves//Practice Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aquawolves – Nationals
+X-WR-CALDESC:Practice times from Coach's posts on the Aquawolves News page.
+  DRAFT events are tentative. Volunteer-run\; check the team site if in dou
+ bt.
+X-WR-TIMEZONE:America/Denver
+X-APPLE-CALENDAR-COLOR:#B3261E
+COLOR:#B3261E
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:20261221-nationals-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20261221T200000Z
+DTEND:20261221T220000Z
+SUMMARY:Nationals practice
+LOCATION:Cherry Creek HS Pool\, 9300 E Union Ave\, Greenwood Village\, CO 8
+ 0111
+DESCRIPTION:Posted in: Schedule for Winter Break (https://www.gomotionapp.c
+ om/team/csawst/page/news/582917/schedule-for-winter-break)
+STATUS:CONFIRMED
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-nationals-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20261222T210000Z
+DTEND:20261222T223000Z
+SUMMARY:Nationals practice
+LOCATION:Cherry Creek HS Pool\, 9300 E Union Ave\, Greenwood Village\, CO 8
+ 0111
+DESCRIPTION:Posted in: Schedule for Winter Break (https://www.gomotionapp.c
+ om/team/csawst/page/news/582917/schedule-for-winter-break)
+STATUS:CONFIRMED
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-nationals-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20261223T180000Z
+DTEND:20261223T200000Z
+SUMMARY:Nationals practice
+LOCATION:Sundance Hills Swim & Tennis\, 5626 S Galena St\, Greenwood Villag
+ e\, CO 80111
+DESCRIPTION:Posted in: Schedule for Winter Break (https://www.gomotionapp.c
+ om/team/csawst/page/news/582917/schedule-for-winter-break)
+STATUS:CONFIRMED
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-nationals-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20261226T160000Z
+DTEND:20261226T180000Z
+SUMMARY:Nationals practice
+LOCATION:Sundance Hills Swim & Tennis\, 5626 S Galena St\, Greenwood Villag
+ e\, CO 80111
+DESCRIPTION:Posted in: Schedule for Winter Break (https://www.gomotionapp.c
+ om/team/csawst/page/news/582917/schedule-for-winter-break)
+STATUS:CONFIRMED
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-nationals-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20261228T193000Z
+DTEND:20261228T213000Z
+SUMMARY:DRAFT – Nationals practice
+LOCATION:Cherry Creek HS Pool\, 9300 E Union Ave\, Greenwood Village\, CO 8
+ 0111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nPosted in: Schedule for Winter Break (https:
+ //www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-bre
+ ak)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-nationals-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20261230T220000Z
+DTEND:20261231T000000Z
+SUMMARY:DRAFT – Nationals practice
+LOCATION:Cherry Creek HS Pool\, 9300 E Union Ave\, Greenwood Village\, CO 8
+ 0111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nPosted in: Schedule for Winter Break (https:
+ //www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-bre
+ ak)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-nationals-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20261231T160000Z
+DTEND:20261231T180000Z
+SUMMARY:DRAFT – Nationals practice
+LOCATION:Sundance Hills Swim & Tennis\, 5626 S Galena St\, Greenwood Villag
+ e\, CO 80111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nPosted in: Schedule for Winter Break (https:
+ //www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-bre
+ ak)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-nationals-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20270101T160000Z
+DTEND:20270101T180000Z
+SUMMARY:DRAFT – Nationals practice
+LOCATION:Sundance Hills Swim & Tennis\, 5626 S Galena St\, Greenwood Villag
+ e\, CO 80111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nPosted in: Schedule for Winter Break (https:
+ //www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-bre
+ ak)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-nationals-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20270102T160000Z
+DTEND:20270102T180000Z
+SUMMARY:DRAFT – Nationals practice
+LOCATION:Sundance Hills Swim & Tennis\, 5626 S Galena St\, Greenwood Villag
+ e\, CO 80111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nPosted in: Schedule for Winter Break (https:
+ //www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-bre
+ ak)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+END:VCALENDAR

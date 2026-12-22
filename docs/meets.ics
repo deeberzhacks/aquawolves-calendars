@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aquawolves//Practice Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aquawolves – Meets
+X-WR-CALDESC:Meet days from Coach's schedule posts.
+X-WR-TIMEZONE:America/Denver
+X-APPLE-CALENDAR-COLOR:#E4572E
+COLOR:#E4572E
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:20261229-meet@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:DRAFT – Swim meet
+DESCRIPTION:Tentative: from Coach's DRAFT schedule.\nMeet info: https://www
+ .gomotionapp.com/team/csawst/page/meet-info/events#/team-events/upcoming\n
+ Posted in: Schedule for Winter Break (https://www.gomotionapp.com/team/csa
+ wst/page/news/582917/schedule-for-winter-break)
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-meet@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:DRAFT – Swim meet
+DESCRIPTION:Tentative: from Coach's DRAFT schedule.\nMeet info: https://www
+ .gomotionapp.com/team/csawst/page/meet-info/events#/team-events/upcoming\n
+ Posted in: Schedule for Winter Break (https://www.gomotionapp.com/team/csa
+ wst/page/news/582917/schedule-for-winter-break)
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR

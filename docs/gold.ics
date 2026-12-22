@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aquawolves//Practice Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aquawolves – Gold
+X-WR-CALDESC:Practice times from Coach's posts on the Aquawolves News page.
+  DRAFT events are tentative. Volunteer-run\; check the team site if in dou
+ bt.
+X-WR-TIMEZONE:America/Denver
+X-APPLE-CALENDAR-COLOR:#C89B0C
+COLOR:#C89B0C
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:20261221-gold-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20261221T220000Z
+DTEND:20261221T233000Z
+SUMMARY:Gold practice
+LOCATION:Cherry Creek HS Pool\, 9300 E Union Ave\, Greenwood Village\, CO 8
+ 0111
+DESCRIPTION:Posted in: Schedule for Winter Break (https://www.gomotionapp.c
+ om/team/csawst/page/news/582917/schedule-for-winter-break)
+STATUS:CONFIRMED
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-gold-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20261222T223000Z
+DTEND:20261223T000000Z
+SUMMARY:Gold practice
+LOCATION:Cherry Creek HS Pool\, 9300 E Union Ave\, Greenwood Village\, CO 8
+ 0111
+DESCRIPTION:Posted in: Schedule for Winter Break (https://www.gomotionapp.c
+ om/team/csawst/page/news/582917/schedule-for-winter-break)
+STATUS:CONFIRMED
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-gold-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20261226T180000Z
+DTEND:20261226T193000Z
+SUMMARY:Gold practice
+LOCATION:Sundance Hills Swim & Tennis\, 5626 S Galena St\, Greenwood Villag
+ e\, CO 80111
+DESCRIPTION:Posted in: Schedule for Winter Break (https://www.gomotionapp.c
+ om/team/csawst/page/news/582917/schedule-for-winter-break)
+STATUS:CONFIRMED
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-gold-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20261228T213000Z
+DTEND:20261228T230000Z
+SUMMARY:DRAFT – Gold practice
+LOCATION:Cherry Creek HS Pool\, 9300 E Union Ave\, Greenwood Village\, CO 8
+ 0111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nPosted in: Schedule for Winter Break (https:
+ //www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-bre
+ ak)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-gold-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20261229T193000Z
+DTEND:20261229T210000Z
+SUMMARY:DRAFT – Gold practice
+LOCATION:Cherry Creek HS Pool\, 9300 E Union Ave\, Greenwood Village\, CO 8
+ 0111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nPosted in: Schedule for Winter Break (https:
+ //www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-bre
+ ak)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-gold-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20261231T000000Z
+DTEND:20261231T013000Z
+SUMMARY:DRAFT – Gold practice
+LOCATION:Cherry Creek HS Pool\, 9300 E Union Ave\, Greenwood Village\, CO 8
+ 0111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nPosted in: Schedule for Winter Break (https:
+ //www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-bre
+ ak)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-gold-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20261231T180000Z
+DTEND:20261231T193000Z
+SUMMARY:DRAFT – Gold practice
+LOCATION:Sundance Hills Swim & Tennis\, 5626 S Galena St\, Greenwood Villag
+ e\, CO 80111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nPosted in: Schedule for Winter Break (https:
+ //www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-bre
+ ak)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-gold-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20270101T180000Z
+DTEND:20270101T193000Z
+SUMMARY:DRAFT – Gold practice
+LOCATION:Sundance Hills Swim & Tennis\, 5626 S Galena St\, Greenwood Villag
+ e\, CO 80111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nPosted in: Schedule for Winter Break (https:
+ //www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-bre
+ ak)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-gold-1@aquawolves-calendars
+DTSTAMP:20261222T221439Z
+DTSTART:20270102T180000Z
+DTEND:20270102T193000Z
+SUMMARY:DRAFT – Gold practice
+LOCATION:Sundance Hills Swim & Tennis\, 5626 S Galena St\, Greenwood Villag
+ e\, CO 80111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nPosted in: Schedule for Winter Break (https:
+ //www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-bre
+ ak)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-w
+ inter-break
+END:VEVENT
+END:VCALENDAR
