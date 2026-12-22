@@ -37,6 +37,7 @@ from bs4 import BeautifulSoup
 
 # ---------------------------------------------------------------- settings --
 TEAM = "Aquawolves"
+CONTACT_EMAIL = "david.birks@me.com"   # shown on the subscribe page for questions
 
 # (calendar name, file name, how the coach writes it, calendar color)
 # Longer names first, so "National Prep" is never read as "Nationals".
@@ -618,6 +619,9 @@ def build_page(store, today):
   .how p {{ margin:0 0 8px; }}
   .tips {{ margin:0; padding-left:18px; }}
   .tips li {{ margin:6px 0; }}
+  .meta {{ margin:10px 0 0; padding-top:10px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }}
+  .meta + .meta {{ margin-top:4px; padding-top:0; border-top:0; }}
+  .meta a {{ color:var(--accent); font-weight:600; }}
   .pick {{ font-weight:700; color:#fff; background:var(--accent); border-radius:6px; padding:1px 7px; white-space:nowrap; }}
   ul.grid {{ list-style:none; padding:0; margin:0; display:grid; gap:14px; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); }}
   .cal {{ background:var(--card); border:1px solid var(--line); border-top:4px solid var(--c); border-radius:14px; padding:16px; }}
@@ -653,11 +657,13 @@ def build_page(store, today):
       <li><b>Google Calendar:</b> tap <b>Google</b> on a computer. Google has no refresh setting and checks on its own schedule,
       so changes can take up to a day to appear. For same-day changes, check the team site.</li>
     </ul>
+    <p class="meta">{html.escape(changed_txt)}</p>
+    <p class="meta">Schedules come from Coach's posts on the Aquawolves News page. This is a volunteer-run convenience;
+    if anything looks off, the team site is the source of truth. Questions? Email
+    <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>.</p>
   </div>
   <ul class="grid">{''.join(cards)}
   </ul>
-  <p class="note">{html.escape(changed_txt)} Schedules come from Coach's posts on the Aquawolves News page.
-  This is a volunteer-run convenience; if anything looks off, the team site is the source of truth.</p>
 </div></main>
 <script>
   document.querySelectorAll('.copy').forEach(function (b) {{
