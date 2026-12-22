@@ -1,0 +1,61 @@
+name: Swim schedule sync
+
+on:
+  schedule:
+    # Times are UTC (Denver is UTC-7 in winter, UTC-6 in summer).
+    - cron: "0 22,23 * * 0"     # Sunday ~3-5pm Denver
+    - cron: "0 0-6 * * 1"       # Sunday evening Denver, hourly until ~11pm
+    - cron: "0 15,20 * * *"     # every day ~8am and ~1pm Denver
+    - cron: "0 1 * * 2-6"       # weeknights ~6pm Denver
+  workflow_dispatch: {}         # the "Run workflow" button
+
+permissions:
+  contents: write    # save the updated calendars back to the repo
+  pages: write       # publish the docs folder with GitHub Pages
+  id-token: write
+
+concurrency:
+  group: swim-calendars
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      # Only used to read meet names from the Events page. If it fails,
+      # the practice calendars still update.
+      - run: python -m playwright install --with-deps chromium
+        continue-on-error: true
+
+      - name: Build calendars
+        run: python swim_sync.py
+
+      - name: Save calendar changes
+        run: |
+          git config user.name "aquawolves-calendar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then
+            echo "No calendar changes."
+          else
+            git commit -m "Update swim calendars"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v4
