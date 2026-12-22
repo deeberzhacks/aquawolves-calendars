@@ -15,7 +15,11 @@
   header p { margin:0; opacity:.85; max-width:560px; }
   main { margin-top:-32px; padding:0 16px 40px; }
   .how { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin-bottom:18px; font-size:15px; }
-  .how b { color:var(--accent); }
+  .how b { color:var(--ink); }
+  .how p { margin:0 0 8px; }
+  .tips { margin:0; padding-left:18px; }
+  .tips li { margin:6px 0; }
+  .pick { font-weight:700; color:#fff; background:var(--accent); border-radius:6px; padding:1px 7px; white-space:nowrap; }
   ul.grid { list-style:none; padding:0; margin:0; display:grid; gap:14px; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); }
   .cal { background:var(--card); border:1px solid var(--line); border-top:4px solid var(--c); border-radius:14px; padding:16px; }
   .cal-head { display:flex; align-items:center; gap:10px; }
@@ -40,8 +44,16 @@
 </div></header>
 <main><div class="wrap">
   <div class="how">
-    Tap <b>Subscribe on iPhone / Mac</b> on your phone to subscribe in Apple Calendar, or <b>Google</b> on a computer for Google Calendar.
-    Events marked <span class="draft">DRAFT</span> come from Coach's tentative schedule and switch to final automatically.
+    <p>Pick your swimmer's group below. Events marked <span class="draft">DRAFT</span> come from Coach's tentative
+    schedule and switch to final automatically.</p>
+    <ul class="tips">
+      <li><b>iPhone:</b> tap <b>Subscribe on iPhone / Mac</b>, then <b>Subscribe</b>. Nothing else to set; your phone checks for changes on its own.</li>
+      <li><b>Mac:</b> click <b>Subscribe on iPhone / Mac</b>. In the box that opens, set <b>Auto-refresh</b> to
+      <span class="pick">Every hour</span> (it starts on Every week, which can leave you days behind) and <b>Location</b> to <b>iCloud</b> so it syncs to your phone.
+      Already subscribed? Right-click the calendar, choose <b>Get Info</b>, and change Auto-refresh.</li>
+      <li><b>Google Calendar:</b> tap <b>Google</b> on a computer. Google has no refresh setting and checks on its own schedule,
+      so changes can take up to a day to appear. For same-day changes, check the team site.</li>
+    </ul>
   </div>
   <ul class="grid">
       <li class="cal" style="--c:#B3261E">
