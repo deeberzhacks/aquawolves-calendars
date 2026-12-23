@@ -590,6 +590,12 @@ def build_page(store, today):
         </div>
       </li>""")
 
+    # Link to the newest post the calendars are using (highest post id)
+    latest = max(store["days"].values(), key=lambda r: r.get("post_id", 0), default=None)
+    latest_html = ""
+    if latest:
+        latest_html = (f'Latest schedule: <a href="{html.escape(latest["post_url"])}" target="_blank" '
+                       f'rel="noopener">{html.escape(latest["post_title"])}</a>')
     changed = max((r.get("updated", "") for r in store["days"].values()), default="")
     changed_txt = ""
     if changed:
@@ -658,7 +664,8 @@ def build_page(store, today):
       so changes can take up to a day to appear. For same-day changes, check the team site.</li>
     </ul>
     <p class="meta">{html.escape(changed_txt)}</p>
-    <p class="meta">Schedules come from Coach's posts on the Aquawolves News page. This is a volunteer-run convenience;
+    <p class="meta">{latest_html}</p>
+    <p class="meta">Schedules come from Coach's posts on the <a href="{NEWS_URL}" target="_blank" rel="noopener">Aquawolves News page</a>. This is a volunteer-run convenience;
     if anything looks off, the team site is the source of truth. Questions? Email
     <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>.</p>
   </div>
