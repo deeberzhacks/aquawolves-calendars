@@ -100,10 +100,54 @@ class Day:
 
 
 # --------------------------------------------------------------- web pages --
+class SiteError(Exception):
+    """The team site didn't return the page (blocked, down, or unreachable)."""
+
+
 def get(url: str) -> str:
-    r = requests.get(url, headers=HEADERS, timeout=30)
-    r.raise_for_status()
+    try:
+        r = requests.get(url, headers=HEADERS, timeout=30)
+    except requests.RequestException as e:
+        raise SiteError(f"couldn't reach {url}: {type(e).__name__}: {e}")
+    if r.status_code != 200:
+        h = r.headers
+        clues = {k: h.get(k) for k in ("Server", "Retry-After", "cf-ray", "cf-mitigated",
+                                       "x-amzn-waf-action", "x-iinfo", "Content-Type") if h.get(k)}
+        body = " ".join(BeautifulSoup(r.text[:5000], "html.parser").get_text(" ").split())[:300]
+        raise SiteError(f"HTTP {r.status_code} from {url}\n  headers: {clues}\n  page says: {body!r}")
     return r.text
+
+
+SITE_STATUS = Path("docs") / "data" / "site_status.json"
+ALERT_AFTER = timedelta(hours=24)   # email (fail the run) only if the site has been unreachable this long
+
+
+def site_trouble(err: SiteError, now: datetime):
+    """Record a failed fetch. Calendars are left untouched. Fails the run (so
+    GitHub emails) only once the site has been unreachable for ALERT_AFTER."""
+    try:
+        status = json.loads(SITE_STATUS.read_text())
+    except Exception:
+        status = {}
+    first = status.get("first_failure") or now.isoformat()
+    status = {"first_failure": first, "last_failure": now.isoformat(),
+              "failures": status.get("failures", 0) + 1, "last_error": str(err)[:1000]}
+    SITE_STATUS.parent.mkdir(parents=True, exist_ok=True)
+    SITE_STATUS.write_text(json.dumps(status, indent=1) + "\n")
+    since = now - datetime.fromisoformat(first)
+    print(f"Couldn't read the team site (failure #{status['failures']}, "
+          f"first at {datetime.fromisoformat(first):%a %m/%d %-I:%M %p}).\n{err}\n"
+          "Calendars were left exactly as they were.")
+    if since >= ALERT_AFTER:
+        sys.exit(f"The team site has been unreachable for {since.days}d {since.seconds // 3600}h. "
+                 "See the error above.")
+    print("Not alerting yet: this is often temporary. Will try again next run.")
+
+
+def site_ok():
+    if SITE_STATUS.exists():
+        SITE_STATUS.unlink()
+        print("Team site is reachable again.")
 
 
 def recent_posts():
@@ -710,8 +754,14 @@ def main():
     now_iso = now.replace(microsecond=0).isoformat()
 
     entries, schedule_posts, unreadable = [], 0, []
-    for post_id, url in recent_posts():
-        title, days, notes = parse_post(post_id, url, get(url), today)
+    try:
+        pages = [(pid, url, get(url)) for pid, url in recent_posts()]
+    except SiteError as err:
+        site_trouble(err, now)
+        return
+    site_ok()
+    for post_id, url, page in pages:
+        title, days, notes = parse_post(post_id, url, page, today)
         if not notes:
             if re.search(r"\bschedule\b", title, re.I):
                 unreadable.append(title)
