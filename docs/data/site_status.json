@@ -1,6 +1,0 @@
-{
- "first_failure": "2026-12-25T13:26:56.247226-07:00",
- "last_failure": "2026-12-25T13:26:56.247226-07:00",
- "failures": 1,
- "last_error": "HTTP 403 from https://www.gomotionapp.com/team/csawst/page/news\n  headers: {'Server': 'cloudflare', 'cf-ray': 'a6fa95664acbc3af-PDX', 'Content-Type': 'text/html'}\n  page says: 'SportsEngine Motion Scheduled Maintenance SportsEngine Motion Scheduled Maintenance We are currently undergoing scheduled maintenance, and we apologize for any inconvenience. Please check back soon. You can either view or sign up for status updates here . Thank you for your patience and for being a '"
-}
