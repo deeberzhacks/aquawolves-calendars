@@ -284,11 +284,11 @@
    "updated": "2026-12-22T15:14:39-07:00"
   },
   "2026-12-28": {
-   "draft": true,
+   "draft": false,
    "meet": false,
-   "post_id": 582917,
-   "post_title": "Schedule for Winter Break",
-   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-break",
+   "post_id": 585791,
+   "post_title": "Schedule Week 2 of Winter Break",
+   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/585791/schedule-week-2-of-winter-break",
    "practices": [
     {
      "address": "9300 E Union Ave, Greenwood Village, CO 80111",
@@ -363,14 +363,14 @@
      "start": 1110
     }
    ],
-   "updated": "2026-12-22T15:14:39-07:00"
+   "updated": "2026-12-27T09:43:48-07:00"
   },
   "2026-12-29": {
-   "draft": true,
+   "draft": false,
    "meet": true,
-   "post_id": 582917,
-   "post_title": "Schedule for Winter Break",
-   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-break",
+   "post_id": 585791,
+   "post_title": "Schedule Week 2 of Winter Break",
+   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/585791/schedule-week-2-of-winter-break",
    "practices": [
     {
      "address": "9300 E Union Ave, Greenwood Village, CO 80111",
@@ -418,14 +418,14 @@
      "start": 870
     }
    ],
-   "updated": "2026-12-22T15:14:39-07:00"
+   "updated": "2026-12-27T09:43:48-07:00"
   },
   "2026-12-30": {
-   "draft": true,
+   "draft": false,
    "meet": false,
-   "post_id": 582917,
-   "post_title": "Schedule for Winter Break",
-   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-break",
+   "post_id": 585791,
+   "post_title": "Schedule Week 2 of Winter Break",
+   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/585791/schedule-week-2-of-winter-break",
    "practices": [
     {
      "address": "9300 E Union Ave, Greenwood Village, CO 80111",
@@ -500,14 +500,14 @@
      "start": 1110
     }
    ],
-   "updated": "2026-12-22T15:14:39-07:00"
+   "updated": "2026-12-27T09:43:48-07:00"
   },
   "2026-12-31": {
-   "draft": true,
+   "draft": false,
    "meet": false,
-   "post_id": 582917,
-   "post_title": "Schedule for Winter Break",
-   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-break",
+   "post_id": 585791,
+   "post_title": "Schedule Week 2 of Winter Break",
+   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/585791/schedule-week-2-of-winter-break",
    "practices": [
     {
      "address": "5626 S Galena St, Greenwood Village, CO 80111",
@@ -526,24 +526,6 @@
      "location": "Sundance Hills Swim & Tennis",
      "notes": [],
      "start": 660
-    },
-    {
-     "address": "5626 S Galena St, Greenwood Village, CO 80111",
-     "details": "?? unless needed",
-     "end": 810,
-     "group": "Blue",
-     "location": "Sundance Hills Swim & Tennis",
-     "notes": [],
-     "start": 750
-    },
-    {
-     "address": "5626 S Galena St, Greenwood Village, CO 80111",
-     "details": "?? unless needed",
-     "end": 810,
-     "group": "Bronze",
-     "location": "Sundance Hills Swim & Tennis",
-     "notes": [],
-     "start": 750
     },
     {
      "address": "5626 S Galena St, Greenwood Village, CO 80111",
@@ -571,25 +553,16 @@
      "location": "Sundance Hills Swim & Tennis",
      "notes": [],
      "start": 840
-    },
-    {
-     "address": "5626 S Galena St, Greenwood Village, CO 80111",
-     "details": "",
-     "end": 960,
-     "group": "Seniors",
-     "location": "Sundance Hills Swim & Tennis",
-     "notes": [],
-     "start": 840
     }
    ],
-   "updated": "2026-12-22T15:14:39-07:00"
+   "updated": "2026-12-27T09:43:48-07:00"
   },
   "2027-01-01": {
-   "draft": true,
+   "draft": false,
    "meet": false,
-   "post_id": 582917,
-   "post_title": "Schedule for Winter Break",
-   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-break",
+   "post_id": 585791,
+   "post_title": "Schedule Week 2 of Winter Break",
+   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/585791/schedule-week-2-of-winter-break",
    "practices": [
     {
      "address": "5626 S Galena St, Greenwood Village, CO 80111",
@@ -621,6 +594,15 @@
     {
      "address": "5626 S Galena St, Greenwood Village, CO 80111",
      "details": "",
+     "end": 810,
+     "group": "Bronze",
+     "location": "Sundance Hills Swim & Tennis",
+     "notes": [],
+     "start": 750
+    },
+    {
+     "address": "5626 S Galena St, Greenwood Village, CO 80111",
+     "details": "",
      "end": 840,
      "group": "Silver",
      "location": "Sundance Hills Swim & Tennis",
@@ -637,14 +619,14 @@
      "start": 840
     }
    ],
-   "updated": "2026-12-22T15:14:39-07:00"
+   "updated": "2026-12-27T09:43:48-07:00"
   },
   "2027-01-02": {
-   "draft": true,
+   "draft": false,
    "meet": false,
-   "post_id": 582917,
-   "post_title": "Schedule for Winter Break",
-   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-break",
+   "post_id": 585791,
+   "post_title": "Schedule Week 2 of Winter Break",
+   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/585791/schedule-week-2-of-winter-break",
    "practices": [
     {
      "address": "5626 S Galena St, Greenwood Village, CO 80111",
@@ -728,16 +710,16 @@
      "start": 840
     }
    ],
-   "updated": "2026-12-22T15:14:39-07:00"
+   "updated": "2026-12-27T09:43:48-07:00"
   },
   "2027-01-03": {
-   "draft": true,
+   "draft": false,
    "meet": true,
-   "post_id": 582917,
-   "post_title": "Schedule for Winter Break",
-   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/582917/schedule-for-winter-break",
+   "post_id": 585791,
+   "post_title": "Schedule Week 2 of Winter Break",
+   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/585791/schedule-week-2-of-winter-break",
    "practices": [],
-   "updated": "2026-12-22T15:14:39-07:00"
+   "updated": "2026-12-27T09:43:48-07:00"
   }
  }
 }

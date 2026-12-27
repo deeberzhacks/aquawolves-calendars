@@ -12,28 +12,28 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:20261229-meet@aquawolves-calendars
-DTSTAMP:20261222T221439Z
+DTSTAMP:20261227T164348Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:DRAFT – Swim meet
-DESCRIPTION:Tentative: from Coach's DRAFT schedule.\nMeet info: https://www
- .gomotionapp.com/team/csawst/page/meet-info/events#/team-events/upcoming\n
- Posted in: Schedule for Winter Break (https://www.gomotionapp.com/team/csa
- wst/page/news/582917/schedule-for-winter-break)
+SUMMARY:Swim meet
+DESCRIPTION:Meet info: https://www.gomotionapp.com/team/csawst/page/meet-in
+ fo/events#/team-events/upcoming\nPosted in: Schedule Week 2 of Winter Brea
+ k (https://www.gomotionapp.com/team/csawst/page/news/585791/schedule-week-
+ 2-of-winter-break)
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103-meet@aquawolves-calendars
-DTSTAMP:20261222T221439Z
+DTSTAMP:20261227T164348Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:DRAFT – Swim meet
-DESCRIPTION:Tentative: from Coach's DRAFT schedule.\nMeet info: https://www
- .gomotionapp.com/team/csawst/page/meet-info/events#/team-events/upcoming\n
- Posted in: Schedule for Winter Break (https://www.gomotionapp.com/team/csa
- wst/page/news/582917/schedule-for-winter-break)
+SUMMARY:Swim meet
+DESCRIPTION:Meet info: https://www.gomotionapp.com/team/csawst/page/meet-in
+ fo/events#/team-events/upcoming\nPosted in: Schedule Week 2 of Winter Brea
+ k (https://www.gomotionapp.com/team/csawst/page/news/585791/schedule-week-
+ 2-of-winter-break)
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
