@@ -720,6 +720,435 @@
    "post_url": "https://www.gomotionapp.com/team/csawst/page/news/585791/schedule-week-2-of-winter-break",
    "practices": [],
    "updated": "2026-12-27T09:43:48-07:00"
+  },
+  "2027-01-04": {
+   "draft": true,
+   "meet": false,
+   "post_id": 585963,
+   "post_title": "Draft Schedule Week of 1/4",
+   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule-week-of-14",
+   "practices": [
+    {
+     "address": "5626 S Galena St, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 720,
+     "group": "Nationals",
+     "location": "Sundance Hills Swim & Tennis",
+     "notes": [],
+     "start": 600
+    },
+    {
+     "address": "5626 S Galena St, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 810,
+     "group": "Cobalt",
+     "location": "Sundance Hills Swim & Tennis",
+     "notes": [],
+     "start": 720
+    },
+    {
+     "address": "5626 S Galena St, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 810,
+     "group": "Gold",
+     "location": "Sundance Hills Swim & Tennis",
+     "notes": [],
+     "start": 720
+    },
+    {
+     "address": "5626 S Galena St, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 930,
+     "group": "National Prep",
+     "location": "Sundance Hills Swim & Tennis",
+     "notes": [],
+     "start": 810
+    },
+    {
+     "address": "5626 S Galena St, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 960,
+     "group": "Seniors",
+     "location": "Sundance Hills Swim & Tennis",
+     "notes": [],
+     "start": 870
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "with Mental Monday",
+     "end": 1185,
+     "group": "Silver",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1080
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 1170,
+     "group": "Blue",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1110
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "with dryland after swim",
+     "end": 1200,
+     "group": "Bronze",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1110
+    }
+   ],
+   "updated": "2027-01-02T12:46:18-07:00"
+  },
+  "2027-01-05": {
+   "draft": true,
+   "meet": false,
+   "post_id": 585963,
+   "post_title": "Draft Schedule Week of 1/4",
+   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule-week-of-14",
+   "practices": [
+    {
+     "address": "5626 S Galena St, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 1080,
+     "group": "Nationals",
+     "location": "Sundance Hills Swim & Tennis",
+     "notes": [],
+     "start": 960
+    },
+    {
+     "address": "5626 S Galena St, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 1140,
+     "group": "Silver",
+     "location": "Sundance Hills Swim & Tennis",
+     "notes": [],
+     "start": 1080
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "with dryland in WR",
+     "end": 1200,
+     "group": "Bronze",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1110
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "with Mental Tuesday",
+     "end": 1230,
+     "group": "Gold",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1110
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "start in WR",
+     "end": 1290,
+     "group": "National Prep",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1170
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "(Tanner)",
+     "end": 1290,
+     "group": "Seniors",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1200
+    }
+   ],
+   "updated": "2027-01-02T12:46:18-07:00"
+  },
+  "2027-01-06": {
+   "draft": true,
+   "meet": false,
+   "post_id": 585963,
+   "post_title": "Draft Schedule Week of 1/4",
+   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule-week-of-14",
+   "practices": [
+    {
+     "address": "5626 S Galena St, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 1110,
+     "group": "Gold",
+     "location": "Sundance Hills Swim & Tennis",
+     "notes": [],
+     "start": 1020
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "with dryland",
+     "end": 1200,
+     "group": "Cobalt",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1110
+    },
+    {
+     "address": "5626 S Galena St, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 1215,
+     "group": "National Prep",
+     "location": "Sundance Hills Swim & Tennis",
+     "notes": [],
+     "start": 1110
+    },
+    {
+     "address": "5626 S Galena St, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 1215,
+     "group": "Seniors",
+     "location": "Sundance Hills Swim & Tennis",
+     "notes": [],
+     "start": 1110
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 1200,
+     "group": "Blue",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1140
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "start in WR",
+     "end": 1290,
+     "group": "Nationals",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1140
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 1200,
+     "group": "Silver",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1140
+    }
+   ],
+   "updated": "2027-01-02T12:46:18-07:00"
+  },
+  "2027-01-07": {
+   "draft": true,
+   "meet": false,
+   "post_id": 585963,
+   "post_title": "Draft Schedule Week of 1/4",
+   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule-week-of-14",
+   "practices": [
+    {
+     "address": "5626 S Galena St, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 1065,
+     "group": "Nationals",
+     "location": "Sundance Hills Swim & Tennis",
+     "notes": [],
+     "start": 960
+    },
+    {
+     "address": "5626 S Galena St, Greenwood Village, CO 80111",
+     "details": "with dryland",
+     "end": 1140,
+     "group": "Gold",
+     "location": "Sundance Hills Swim & Tennis",
+     "notes": [],
+     "start": 1050
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "start with dryland in hallway",
+     "end": 1200,
+     "group": "Bronze",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1110
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "start in WR (Sid)",
+     "end": 1200,
+     "group": "Silver",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1110
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "(Tanner)",
+     "end": 1290,
+     "group": "National Prep",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1200
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "(Tanner)",
+     "end": 1290,
+     "group": "Seniors",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1200
+    }
+   ],
+   "updated": "2027-01-02T12:46:18-07:00"
+  },
+  "2027-01-08": {
+   "draft": true,
+   "meet": false,
+   "post_id": 585963,
+   "post_title": "Draft Schedule Week of 1/4",
+   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule-week-of-14",
+   "practices": [
+    {
+     "address": "5626 S Galena St, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 1050,
+     "group": "Nationals",
+     "location": "Sundance Hills Swim & Tennis",
+     "notes": [],
+     "start": 960
+    },
+    {
+     "address": "5626 S Galena St, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 1140,
+     "group": "National Prep",
+     "location": "Sundance Hills Swim & Tennis",
+     "notes": [],
+     "start": 1050
+    },
+    {
+     "address": "5626 S Galena St, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 1140,
+     "group": "Cobalt",
+     "location": "Sundance Hills Swim & Tennis",
+     "notes": [],
+     "start": 1065
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 1185,
+     "group": "Bronze",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1125
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "(Spencer)",
+     "end": 1215,
+     "group": "Gold",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1125
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "(Sid)",
+     "end": 1185,
+     "group": "Silver",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 1125
+    }
+   ],
+   "updated": "2027-01-02T12:46:18-07:00"
+  },
+  "2027-01-09": {
+   "draft": true,
+   "meet": false,
+   "post_id": 585963,
+   "post_title": "Draft Schedule Week of 1/4",
+   "post_url": "https://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule-week-of-14",
+   "practices": [
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 780,
+     "group": "National Prep",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 660
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 780,
+     "group": "Nationals",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 660
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 840,
+     "group": "Blue",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 780
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "(Spencer)",
+     "end": 870,
+     "group": "Gold",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 780
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "(Spencer)",
+     "end": 870,
+     "group": "Seniors",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 780
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "",
+     "end": 930,
+     "group": "Bronze",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 870
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "(John)",
+     "end": 960,
+     "group": "Cobalt",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 870
+    },
+    {
+     "address": "9300 E Union Ave, Greenwood Village, CO 80111",
+     "details": "(John)",
+     "end": 960,
+     "group": "Silver",
+     "location": "Cherry Creek HS Pool",
+     "notes": [],
+     "start": 870
+    }
+   ],
+   "updated": "2027-01-02T12:46:18-07:00"
   }
  }
 }

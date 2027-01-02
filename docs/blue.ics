@@ -110,4 +110,52 @@ STATUS:CONFIRMED
 URL:https://www.gomotionapp.com/team/csawst/page/news/585791/schedule-week-
  2-of-winter-break
 END:VEVENT
+BEGIN:VEVENT
+UID:20270104-blue-1@aquawolves-calendars
+DTSTAMP:20270102T194618Z
+DTSTART:20270105T013000Z
+DTEND:20270105T023000Z
+SUMMARY:DRAFT – Blue practice
+LOCATION:Cherry Creek HS Pool\, 9300 E Union Ave\, Greenwood Village\, CO 8
+ 0111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nPosted in: Draft Schedule Week of 1/4 (https
+ ://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule-week-of
+ -14)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule
+ -week-of-14
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-blue-1@aquawolves-calendars
+DTSTAMP:20270102T194618Z
+DTSTART:20270107T020000Z
+DTEND:20270107T030000Z
+SUMMARY:DRAFT – Blue practice
+LOCATION:Cherry Creek HS Pool\, 9300 E Union Ave\, Greenwood Village\, CO 8
+ 0111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nPosted in: Draft Schedule Week of 1/4 (https
+ ://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule-week-of
+ -14)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule
+ -week-of-14
+END:VEVENT
+BEGIN:VEVENT
+UID:20270109-blue-1@aquawolves-calendars
+DTSTAMP:20270102T194618Z
+DTSTART:20270109T200000Z
+DTEND:20270109T210000Z
+SUMMARY:DRAFT – Blue practice
+LOCATION:Cherry Creek HS Pool\, 9300 E Union Ave\, Greenwood Village\, CO 8
+ 0111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nPosted in: Draft Schedule Week of 1/4 (https
+ ://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule-week-of
+ -14)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule
+ -week-of-14
+END:VEVENT
 END:VCALENDAR

@@ -124,4 +124,68 @@ STATUS:CONFIRMED
 URL:https://www.gomotionapp.com/team/csawst/page/news/585791/schedule-week-
  2-of-winter-break
 END:VEVENT
+BEGIN:VEVENT
+UID:20270104-cobalt-1@aquawolves-calendars
+DTSTAMP:20270102T194618Z
+DTSTART:20270104T190000Z
+DTEND:20270104T203000Z
+SUMMARY:DRAFT – Cobalt practice
+LOCATION:Sundance Hills Swim & Tennis\, 5626 S Galena St\, Greenwood Villag
+ e\, CO 80111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nPosted in: Draft Schedule Week of 1/4 (https
+ ://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule-week-of
+ -14)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule
+ -week-of-14
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-cobalt-1@aquawolves-calendars
+DTSTAMP:20270102T194618Z
+DTSTART:20270107T013000Z
+DTEND:20270107T030000Z
+SUMMARY:DRAFT – Cobalt practice
+LOCATION:Cherry Creek HS Pool\, 9300 E Union Ave\, Greenwood Village\, CO 8
+ 0111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nWith dryland\nPosted in: Draft Schedule Week
+  of 1/4 (https://www.gomotionapp.com/team/csawst/page/news/585963/draft-sc
+ hedule-week-of-14)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule
+ -week-of-14
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-cobalt-1@aquawolves-calendars
+DTSTAMP:20270102T194618Z
+DTSTART:20270109T004500Z
+DTEND:20270109T020000Z
+SUMMARY:DRAFT – Cobalt practice
+LOCATION:Sundance Hills Swim & Tennis\, 5626 S Galena St\, Greenwood Villag
+ e\, CO 80111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\nPosted in: Draft Schedule Week of 1/4 (https
+ ://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule-week-of
+ -14)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule
+ -week-of-14
+END:VEVENT
+BEGIN:VEVENT
+UID:20270109-cobalt-1@aquawolves-calendars
+DTSTAMP:20270102T194618Z
+DTSTART:20270109T213000Z
+DTEND:20270109T230000Z
+SUMMARY:DRAFT – Cobalt practice
+LOCATION:Cherry Creek HS Pool\, 9300 E Union Ave\, Greenwood Village\, CO 8
+ 0111
+DESCRIPTION:Tentative: from Coach's DRAFT schedule. Times may change when t
+ he final schedule is posted.\n(John)\nPosted in: Draft Schedule Week of 1/
+ 4 (https://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule
+ -week-of-14)
+STATUS:TENTATIVE
+URL:https://www.gomotionapp.com/team/csawst/page/news/585963/draft-schedule
+ -week-of-14
+END:VEVENT
 END:VCALENDAR
